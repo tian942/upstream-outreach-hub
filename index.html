@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upstream Investment Partners — Outreach Copy Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0f2540;
+    --navy-mid: #1a3a5c;
+    --gold: #c4973a;
+    --gold-light: #e8c97a;
+    --cream: #faf8f4;
+    --warm-white: #fff9f2;
+    --text: #1a1a1a;
+    --muted: #666;
+    --border: #e2ddd6;
+    --light-bg: #f0f4f9;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 80px 40px 70px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(196,151,58,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 20%, rgba(26,58,92,0.8) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    position: relative;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    margin: 0 auto 48px;
+    position: relative;
+  }
+
+  /* ── WHY WE CHOSE THEM ── */
+  .why-section {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    padding: 72px 40px;
+  }
+
+  .why-inner {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .why-inner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 400;
+    color: var(--navy);
+    line-height: 1.25;
+    margin-bottom: 32px;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .why-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    padding: 28px 24px;
+    border-radius: 2px;
+  }
+
+  .why-card .number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+
+  .why-card h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .why-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .why-lead {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #333;
+    border-left: 3px solid var(--gold);
+    padding-left: 24px;
+    margin-bottom: 12px;
+  }
+
+  /* ── NAV TABS ── */
+  .nav-tabs {
+    background: var(--navy);
+    padding: 0 40px;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .nav-tabs::-webkit-scrollbar { display: none; }
+
+  .nav-tab {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: rgba(255,255,255,0.5);
+    padding: 18px 20px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: block;
+  }
+
+  .nav-tab:hover { color: rgba(255,255,255,0.85); }
+  .nav-tab.active { color: var(--gold-light); border-bottom-color: var(--gold); }
+
+  /* ── COPY SECTIONS ── */
+  .copy-section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 60px 40px;
+  }
+
+  .copy-section + .copy-section {
+    border-top: 1px solid var(--border);
+  }
+
+  .copy-section-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+
+  .section-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: -6px;
+  }
+
+  .copy-section-header div h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--navy);
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+
+  .copy-section-header div p {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* ── ACCORDION ── */
+  .accordion {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background: white;
+    transition: box-shadow 0.2s;
+  }
+
+  .accordion:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.07); }
+
+  .accordion-trigger {
+    width: 100%;
+    padding: 18px 24px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: left;
+    transition: background 0.15s;
+  }
+
+  .accordion-trigger:hover { background: #fdfaf6; }
+  .accordion.open .accordion-trigger { background: #fdfaf6; border-bottom: 1px solid var(--border); }
+
+  .accordion-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+  }
+
+  .acc-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: rgba(196,151,58,0.1);
+    padding: 3px 8px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .acc-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1.3;
+  }
+
+  .acc-arrow {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--muted);
+    transition: transform 0.25s ease;
+  }
+
+  .accordion.open .acc-arrow { transform: rotate(180deg); }
+
+  .accordion-body {
+    display: none;
+    padding: 0;
+  }
+
+  .accordion.open .accordion-body { display: block; }
+
+  /* ── COPY BLOCK ── */
+  .copy-block {
+    position: relative;
+    background: #fafafa;
+    padding: 28px 32px;
+  }
+
+  .subject-bar {
+    background: var(--navy);
+    color: rgba(255,255,255,0.5);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 8px 32px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .subject-bar span {
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .copy-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .copy-text strong { font-weight: 600; }
+  .copy-text em { font-style: italic; color: #444; }
+
+  .copy-actions {
+    display: flex;
+    gap: 10px;
+    padding: 14px 32px;
+    background: white;
+    border-top: 1px solid var(--border);
+    align-items: center;
+  }
+
+  .btn-copy {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 8px 18px;
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .btn-copy:hover { background: var(--navy-mid); }
+  .btn-copy.copied { background: #2a7a4f; }
+
+  .copy-hint {
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* ── AD TABLE ── */
+  .ad-table { width: 100%; }
+  .ad-row { display: grid; grid-template-columns: 110px 1fr; border-top: 1px solid var(--border); }
+  .ad-row:first-child { border-top: none; }
+  .ad-key {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--navy);
+    background: var(--light-bg);
+    padding: 16px 18px;
+    display: flex;
+    align-items: flex-start;
+  }
+  .ad-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--text);
+    padding: 16px 20px;
+  }
+  .ad-val.headline { font-weight: 600; font-size: 16px; }
+
+  /* ── HEADLINE CARDS ── */
+  .headline-cards { display: flex; flex-direction: column; gap: 12px; }
+
+  .headline-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .hl-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: rgba(196,151,58,0.08);
+    padding: 8px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hl-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--navy);
+    padding: 18px 20px 14px;
+    line-height: 1.3;
+  }
+
+  .hl-actions {
+    padding: 10px 20px 14px;
+    display: flex;
+    gap: 8px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 32px;
+    font-size: 12px;
+    margin-top: 60px;
+  }
+
+  footer span { color: var(--gold); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .hero { padding: 60px 24px 50px; }
+    .why-section { padding: 56px 24px; }
+    .copy-section { padding: 40px 24px; }
+    .nav-tabs { padding: 0 16px; }
+    .copy-block { padding: 24px 20px; }
+    .copy-actions { padding: 12px 20px; }
+    .subject-bar { padding: 8px 20px; }
+    .ad-row { grid-template-columns: 90px 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Kairo Growth Agency · Upstream Investment Partners</div>
+  <h1>Your <em>outreach copy,</em><br>ready to deploy.</h1>
+  <p class="hero-sub">Every email, post, ad, and headline — written for Jon Holmes and Upstream IP. Click any section to expand and copy.</p>
+</section>
+
+<!-- WHY WE CHOSE THEM -->
+<section class="why-section">
+  <div class="why-inner">
+    <div class="section-eyebrow">Our Approach</div>
+    <h2>Why we wrote this copy<br>the way we did</h2>
+
+    <p class="why-lead">Upstream has something most financial firms don't: a genuine, verifiable reason to exist. The copy doesn't manufacture that — it reveals it. Every piece is built around Jon's real story, real numbers, and the real structural problem that independent advice solves.</p>
+
+    <p style="font-size:15px; color:#555; line-height:1.75; margin-top: 16px;">There's no hype. No vague "wealth management" language. Instead, the copy does three things consistently: names the problem the prospect already feels but hasn't articulated, provides specific evidence that makes the promise believable, and makes the next step feel obvious rather than pressured.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="number">01</div>
+        <h3>Enter the conversation they're already having</h3>
+        <p>Every advisor at a wirehouse already knows something is wrong. Every client already feels vaguely unsure. The copy names that feeling precisely — which creates instant credibility.</p>
+      </div>
+      <div class="why-card">
+        <div class="number">02</div>
+        <h3>Specificity over claims</h3>
+        <p>38% vs 91% payout. 70–90% client retention. $180K in missed Social Security benefits. Real numbers build trust faster than any brand promise ever could.</p>
+      </div>
+      <div class="why-card">
+        <div class="number">03</div>
+        <h3>Jon's voice, not a firm's</h3>
+        <p>The copy is written from Jon's perspective — with his story, his 15-year track record, his personal transition. People trust people. Not logos.</p>
+      </div>
+      <div class="why-card">
+        <div class="number">04</div>
+        <h3>Address fears before they're raised</h3>
+        <p>The advisor sequence walks through the five transition fears in sequence. Prospects feel heard before they've objected. That's what removes friction.</p>
+      </div>
+      <div class="why-card">
+        <div class="number">05</div>
+        <h3>Sequenced, not scattered</h3>
+        <p>Each email sequence builds on the last. Day 1 plants curiosity. Day 7 delivers value. Day 21 closes. The arc is intentional — every email earns the next one.</p>
+      </div>
+      <div class="why-card">
+        <div class="number">06</div>
+        <h3>One CTA per touch</h3>
+        <p>Every piece asks for one thing only. Book a call. Download the guide. Send a message. Simplicity at the moment of decision is what converts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STICKY NAV -->
+<nav class="nav-tabs">
+  <a href="#s03" class="nav-tab active">03 · Client Emails</a>
+  <a href="#s04" class="nav-tab">04 · Advisor Emails</a>
+  <a href="#s05" class="nav-tab">05 · LinkedIn Posts</a>
+  <a href="#s06" class="nav-tab">06 · LinkedIn Ads</a>
+  <a href="#s07" class="nav-tab">07 · Headlines & Lead Magnets</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 03 — END CLIENT EMAIL SEQUENCE
+═══════════════════════════════════════════ -->
+<div id="s03">
+<div class="copy-section">
+  <div class="copy-section-header">
+    <div class="section-number">03</div>
+    <div>
+      <h2>End Client Email Nurture — 7 Emails</h2>
+      <p>Trigger on: opt-in, quiz completion, or retargeting download &nbsp;·&nbsp; Schedule: Day 1, 3, 5, 7, 10, 14, 21</p>
+    </div>
+  </div>
+
+  <!-- Email 1 -->
+  <div class="accordion" id="acc-03-1">
+    <button class="accordion-trigger" onclick="toggle('acc-03-1')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 1</span>
+        <span class="acc-title">The thing your financial advisor doesn't want you to ask</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The thing your financial advisor doesn't want you to ask</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-1">Hi [First Name],
+
+Here's a question most people have never thought to ask their financial advisor:
+
+"Are you legally required to put my interests first — or just to recommend something 'suitable'?"
+
+The answer matters more than most people realize.
+
+Advisors at wirehouses and captive firms operate under a suitability standard. That means they can recommend products that are adequate for you — even if better options exist — as long as they're 'suitable.'
+
+Independent fiduciary advisors are held to a different standard. They're legally required to act in your best interest. Full stop. No exceptions for the firm's quarterly targets.
+
+That's the difference Upstream was built on.
+
+Over the next few days, I'm going to walk you through exactly how independent financial planning works, how LPL's open architecture gives our advisors access to the same tools the big firms use without the conflict of interest, and what that means for your retirement, your estate, and your tax strategy.
+
+No pitch. Just information you can actually use.
+
+— Jon Holmes, Founding Partner · Upstream Investment Partners
+
+P.S. If you're the type who skips to the end — here's the short version: independent isn't a downgrade. It's an upgrade. More on that Thursday.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-1', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 2 -->
+  <div class="accordion" id="acc-03-2">
+    <button class="accordion-trigger" onclick="toggle('acc-03-2')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 3</span>
+        <span class="acc-title">Why the best advisors are leaving Merrill Lynch</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>Why the best advisors are leaving Merrill Lynch (and what that means for you)</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-2">Hi [First Name],
+
+Something is happening in financial services that doesn't get covered in the mainstream press.
+
+The advisors who are leaving the wirehouses aren't the ones who couldn't make it. They're the ones who could — and decided the terms weren't worth it anymore.
+
+Because here's how the wirehouse model works: the firm owns the relationship with your money. The advisor manages it, but the platform, the products, and often the investment options are controlled by a corporation with its own financial incentives.
+
+The independent model — what Upstream is built on through our LPL Financial partnership — flips that. The advisor owns the relationship. The client comes first. The platform is open, which means access to any investment product, not just the ones the parent company is pushing this quarter.
+
+Here's what that actually looks like in practice:
+
+You can hold any ETF, fund, or security on the market — not just proprietary ones.
+Your advisor's compensation isn't tied to which products you own.
+Your fee structure is transparent and documented.
+There's no pressure to 'complete' a product portfolio.
+
+None of this is new. But most people don't know it exists until something goes wrong with their current advisor.
+
+You're reading this before something goes wrong. That's a good position to be in.
+
+— Jon
+
+P.S. Thursday I'll send you the seven questions to ask any financial advisor before you trust them with your retirement. Keep an eye out.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-2', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 3 -->
+  <div class="accordion" id="acc-03-3">
+    <button class="accordion-trigger" onclick="toggle('acc-03-3')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 5</span>
+        <span class="acc-title">7 questions to ask before you trust anyone with your money</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>7 questions to ask before you trust anyone with your money</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-3">Hi [First Name],
+
+This is the email I promised. These seven questions have helped dozens of our clients figure out whether their current advisor is actually working for them — or for their firm.
+
+Question 1: Are you a fiduciary?
+If the answer is 'sometimes' or they pause — that's a no.
+
+Question 2: How are you compensated?
+Commissions? AUM fees? Both? Hidden arrangements? You have the right to know exactly how money changes hands.
+
+Question 3: Are any of your recommended products proprietary to your firm?
+If they can't offer alternatives outside their firm's lineup, you're not getting independent advice.
+
+Question 4: Do you have investment minimums — and what happens if my portfolio drops below them?
+Some advisors quietly reduce service quality when accounts dip. Ask upfront.
+
+Question 5: Who else at your firm has access to my account?
+Especially relevant if your advisor ever leaves. Know the continuity plan.
+
+Question 6: What's your investment philosophy in a down market?
+Vague answers here predict vague action when you actually need them most.
+
+Question 7: Have you ever been disciplined by FINRA or the SEC?
+FINRA BrokerCheck is public. They know this. Asking it directly tells you something about their character.
+
+If you want to have a 15-minute conversation to see how Upstream advisors answer these questions — the calendar link is below. No commitment required.
+
+[BOOK YOUR FREE 15-MINUTE CALL]
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-3', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 4 -->
+  <div class="accordion" id="acc-03-4">
+    <button class="accordion-trigger" onclick="toggle('acc-03-4')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 7</span>
+        <span class="acc-title">The retirement math that's quietly wrong for most people</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The retirement math that's quietly wrong for most people</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-4">Hi [First Name],
+
+Most people were taught retirement planning through a framework that made sense 30 years ago and doesn't quite fit today.
+
+The 4% withdrawal rule — the idea that you can safely withdraw 4% of your portfolio annually without running out of money in 30 years — was developed in the 1990s. Before 20-year periods of low bond yields. Before the sequence-of-returns risk that comes with retiring into a volatile market.
+
+Lots of people are still being advised around this framework without being told about its assumptions.
+
+What does a more current retirement plan look like? It looks like:
+
+Dynamic withdrawal strategies that adjust based on market conditions.
+Tax diversification — not just Roth vs. traditional, but how the order of withdrawal affects your lifetime tax bill.
+Healthcare cost planning that accounts for real inflation in medical costs, not headline CPI.
+Social Security optimization that can add $50,000–$200,000+ in lifetime benefits depending on when and how you claim.
+
+None of this is complicated once someone maps it out for you. But it requires an advisor who has the time, the tools, and the incentive to build a real plan instead of plugging you into a template.
+
+If you'd like to see what a truly independent retirement plan looks like for someone at your stage — that's the conversation we have in a first call.
+
+[SCHEDULE YOUR FREE CONSULTATION]
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-4', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 5 -->
+  <div class="accordion" id="acc-03-5">
+    <button class="accordion-trigger" onclick="toggle('acc-03-5')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 10</span>
+        <span class="acc-title">The estate planning mistake I see in almost every new client review</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The estate planning mistake I see in almost every new client review</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-5">Hi [First Name],
+
+When a new client comes to us from a wirehouse, the portfolio is almost always fine. The estate plan almost never is.
+
+The most common issue: beneficiary designations that haven't been updated in 10+ years.
+
+Life changes. Marriages, divorces, deaths, births. But the beneficiary listed on a 401(k) or IRA from 2008 doesn't automatically update. And beneficiary designations override your will. Entirely.
+
+That means the ex-spouse. The person who passed away. The trust that no longer exists. They inherit first.
+
+We do a complete beneficiary review in the first 30 days with every new client. Every single time, we find something that needs to change.
+
+The second most common issue: accounts titled in individual names instead of a trust, which means they go through probate — a public, often expensive, months-long legal process — instead of passing directly to your heirs.
+
+Your financial advisor should be coordinating with your estate attorney. Most don't, because it's not their job in a captive environment. In an independent advisory model, it's absolutely part of the relationship.
+
+If you want us to take a look — the first consultation is a complete picture. No charge.
+
+[BOOK YOUR CONSULTATION]
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-5', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 6 -->
+  <div class="accordion" id="acc-03-6">
+    <button class="accordion-trigger" onclick="toggle('acc-03-6')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 14</span>
+        <span class="acc-title">What David said after his first 90 days with Upstream</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>What David said after his first 90 days with Upstream</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-6">Hi [First Name],
+
+(Story adapted from a real client experience. Name changed for privacy.)
+
+David was a 58-year-old business owner. He'd been with the same wirehouse advisor for 11 years. He wasn't unhappy — he just had this nagging feeling that he wasn't sure if he was getting the best possible advice, or just adequate advice.
+
+He came to Upstream after a referral from his attorney.
+
+In the first review, we found three things his previous advisor had never mentioned: his Social Security claiming strategy was leaving an estimated $180,000 in lifetime benefits on the table. His beneficiary designations were still listing his first wife — divorced 6 years prior. And his portfolio had a 30% allocation to proprietary mutual funds with expense ratios more than double what comparable index alternatives would cost.
+
+None of these were catastrophic. But fixing all three changed his retirement picture meaningfully.
+
+His comment at the 90-day review: 'I didn't realize what I didn't know.'
+
+That's the most common thing we hear. Not that their previous situation was terrible — just that they had no way of knowing what they were missing.
+
+[GET YOUR SECOND OPINION — FREE]
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-6', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email 7 -->
+  <div class="accordion" id="acc-03-7">
+    <button class="accordion-trigger" onclick="toggle('acc-03-7')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 21</span>
+        <span class="acc-title">Still on the fence? Here's what I'd ask yourself.</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>Still on the fence? Here's what I'd ask yourself.</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-03-7">Hi [First Name],
+
+You've been on our list for a few weeks now. You've read about independent advice, fiduciary standards, retirement planning gaps, estate mistakes.
+
+If none of it resonated — that's completely fine. You're probably in good shape.
+
+But if you've found yourself nodding at any of it — particularly the part about not knowing what you don't know — let me ask you something directly:
+
+What would it cost you to be wrong about your current advisor for another five years?
+
+Not financially, necessarily. Just: what would it cost you in peace of mind, in missed optimization, in the feeling that you could have done better for your family?
+
+A 15-minute call costs nothing. It's not a pitch. It's a conversation to see if what we do matches what you need.
+
+If it's not a fit, I'll tell you — and I'll point you toward someone who is.
+
+That's the kind of advisor Upstream was built on.
+
+[SCHEDULE YOUR FREE 15-MINUTE CALL]
+
+— Jon Holmes, Founding Partner · Upstream Investment Partners
+
+P.S. If you have a specific question about your situation before booking — just reply to this email. I read every one.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-03-7', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 04 — ADVISOR EMAIL SEQUENCE
+═══════════════════════════════════════════ -->
+<div id="s04" style="background: #f7f9fc; border-top: 1px solid var(--border);">
+<div class="copy-section">
+  <div class="copy-section-header">
+    <div class="section-number">04</div>
+    <div>
+      <h2>Advisor Recruitment Email Sequence — 5 Emails</h2>
+      <p>Trigger on: LinkedIn inquiry or advisor landing page opt-in &nbsp;·&nbsp; Schedule: Day 1, 3, 5, 7, 10</p>
+    </div>
+  </div>
+
+  <!-- Advisor Email 1 -->
+  <div class="accordion" id="acc-04-1">
+    <button class="accordion-trigger" onclick="toggle('acc-04-1')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 1</span>
+        <span class="acc-title">You already know what's broken. Here's why you haven't fixed it.</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>You already know what's broken. Here's why you haven't fixed it.</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-04-1">Hi [First Name],
+
+You didn't get into this business to execute someone else's product shelf.
+
+But at some point in the last few years, that became a bigger and bigger part of the job. The compliance checklists got longer. The proprietary product quotas got louder. The open architecture you were promised at recruitment got narrower.
+
+You're still producing. Probably well. But the gap between the advisor you wanted to be and the job you're actually doing — that gap has been getting harder to ignore.
+
+Here's the thing: that gap is not a you problem. It's a structural problem. And it's fixable.
+
+15 years ago, I walked away from a wirehouse because I couldn't reconcile what I knew was right for my clients with what the firm needed me to do. I built Upstream to create the environment I wish I'd had when I made that move.
+
+130+ advisors have made the transition with us. Across 17 states. Through LPL Financial — the largest independent broker-dealer in the country.
+
+Over the next few days, I'm going to address the five fears that stop most advisors from making this move. Not to overcome your objections — but because you deserve to make this decision with accurate information.
+
+— Jon Holmes, Founding Partner · Upstream Investment Partners
+
+P.S. The five fears, in order: client retention, compliance, technology, income in year one, and culture. We'll take them one at a time.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-04-1', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advisor Email 2 -->
+  <div class="accordion" id="acc-04-2">
+    <button class="accordion-trigger" onclick="toggle('acc-04-2')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 3</span>
+        <span class="acc-title">The client retention number that will either terrify you or set you free</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The client retention number that will either terrify you or set you free</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-04-2">Hi [First Name],
+
+Let's address the fear most advisors won't say out loud:
+
+"What if I go independent and my clients don't follow me?"
+
+Here's the data: industry-wide, advisors who move to independence retain an average of 70–90% of their client AUM within the first 12 months.
+
+Why? Because your clients chose you. Not your firm's logo. Not the branch office. You — your relationship with them, your understanding of their situation, your face and your phone number.
+
+The firm wants you to believe the brand is what clients trust. In reality, the brand is what they use to recruit advisors. The clients trust the person.
+
+Now, the honest caveat: there are things that affect retention. How you handle the transition communication matters enormously. Timing matters. The words you use with clients makes a real difference.
+
+That's exactly what we help with. We've walked 130+ advisors through this conversation. We know what works, what doesn't, and how to protect the relationships you've spent years building.
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-04-2', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advisor Email 3 -->
+  <div class="accordion" id="acc-04-3">
+    <button class="accordion-trigger" onclick="toggle('acc-04-3')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 5</span>
+        <span class="acc-title">The part everyone makes complicated (it's not)</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The part everyone makes complicated (it's not)</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-04-3">Hi [First Name],
+
+Two fears today, because they're related: compliance and technology.
+
+On compliance:
+The compliance transition is the most over-complicated thing in advisor recruiting. Here's the reality: when you move to an independent model under LPL Financial, you're moving to a firm that handles compliance for 22,000+ advisors nationwide. Their compliance infrastructure is institutional-grade.
+
+You get the full LPL compliance team, legal support, and regulatory infrastructure — without being handcuffed to their product shelf, because LPL is an independent BD, not a manufacturer.
+
+Our team manages the transition protocol: the U5, the U4 transfer, the client notice requirements, the account transfer paperwork. You focus on client relationships. We handle the mechanics.
+
+On technology:
+The technology at independent platforms now matches or exceeds the wirehouses. Through LPL, you get access to ClientWorks — portfolio management, financial planning tools, client reporting, and custodial services. The difference: at a wirehouse, the technology serves the firm's data needs. In the independent model, it serves you and your clients.
+
+— Jon</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-04-3', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advisor Email 4 -->
+  <div class="accordion" id="acc-04-4">
+    <button class="accordion-trigger" onclick="toggle('acc-04-4')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 7</span>
+        <span class="acc-title">The income math most advisors never get to see</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>The income math most advisors never get to see</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-04-4">Hi [First Name],
+
+This is the fear that keeps more advisors stuck than any other, so I want to be very direct about how the economics actually work.
+
+At a wirehouse, your payout on production is typically 35–45%. The firm keeps the rest.
+
+In an independent model through LPL, payouts are typically 85–95% of your production. The difference goes to you, not the firm.
+
+On a $500,000 production year, that's the difference between keeping $175,000–$225,000 (wirehouse) and keeping $425,000–$475,000 (independent). That spread is real, and most advisors inside captive environments have never had it shown to them on paper.
+
+There are real costs on the independent side: technology, compliance, office infrastructure, support staff. We'll be honest with you about what they look like for your specific book size.
+
+But for most advisors producing $400K+, the independent model is more economical by a meaningful margin in year one — not year five.
+
+The math is worth doing on your actual numbers. That's part of what we work through together in a discovery call.
+
+— Jon
+
+P.S. One more email to go — the culture question. It's the one most advisors don't ask, but it's the one that determines whether this actually feels like home.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-04-4', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advisor Email 5 -->
+  <div class="accordion" id="acc-04-5">
+    <button class="accordion-trigger" onclick="toggle('acc-04-5')">
+      <div class="accordion-label">
+        <span class="acc-tag">Day 10</span>
+        <span class="acc-title">"Independent… but not alone." What that actually means.</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="subject-bar">Subject <span>"Independent… but not alone." What that actually means.</span></div>
+      <div class="copy-block">
+        <div class="copy-text" id="text-04-5">Hi [First Name],
+
+The fear nobody talks about isn't compliance or income. It's this:
+
+"What if independence is just... lonely?"
+
+The branch office has energy, colleagues, shared resources, someone to run an idea by. The independent model, at its worst, can feel like a one-person operation with a fancier payout.
+
+This was the thing I was most intentional about when I built Upstream. The tagline isn't marketing — it's the design principle:
+
+"Independent... but not alone."
+
+130+ advisors across 17 states. Regular peer networks, business development resources, shared best practices. Access to specialists — estate planning, tax strategy, business succession — so you can offer comprehensive planning without building a 20-person team.
+
+The resources of a large firm. The autonomy of true independence. The culture of a network that chose to be here rather than defaulted into it.
+
+The only way to know if it's what you're looking for is to have the conversation.
+
+30 minutes. No pitch. I'll answer every question honestly — including the ones where Upstream might not be the right fit.
+
+[SCHEDULE YOUR DISCOVERY CALL WITH JON]
+
+— Jon Holmes, Founding Partner · Upstream Investment Partners
+
+P.S. We're selective about who we bring on — not because we're exclusive, but because the culture we've built depends on advisors who chose independence for the right reasons. If that's you, I want to hear from you.</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('text-04-5', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Email
+        </button>
+        <span class="copy-hint">Click to copy full text to clipboard</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 05 — LINKEDIN POSTS
+═══════════════════════════════════════════ -->
+<div id="s05">
+<div class="copy-section">
+  <div class="copy-section-header">
+    <div class="section-number">05</div>
+    <div>
+      <h2>LinkedIn Posts — Jon Holmes Personal Profile</h2>
+      <p>6 posts &nbsp;·&nbsp; Post 2× per week &nbsp;·&nbsp; Add a photo or graphic to each for maximum reach</p>
+    </div>
+  </div>
+
+  <div id="s05-posts"></div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 06 — LINKEDIN ADS
+═══════════════════════════════════════════ -->
+<div id="s06" style="background: #f7f9fc; border-top: 1px solid var(--border);">
+<div class="copy-section">
+  <div class="copy-section-header">
+    <div class="section-number">06</div>
+    <div>
+      <h2>LinkedIn Ads — Advisor Recruitment</h2>
+      <p>3 variants &nbsp;·&nbsp; Run simultaneously &nbsp;·&nbsp; Optimize at 300+ impressions each</p>
+    </div>
+  </div>
+
+  <div id="s06-ads"></div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 07 — HEADLINES & LEAD MAGNETS
+═══════════════════════════════════════════ -->
+<div id="s07" style="border-top: 1px solid var(--border);">
+<div class="copy-section">
+  <div class="copy-section-header">
+    <div class="section-number">07</div>
+    <div>
+      <h2>Landing Page Headlines & Lead Magnet Titles</h2>
+      <p>Click to expand each group — copy and paste into your page builder</p>
+    </div>
+  </div>
+
+  <div id="s07-content"></div>
+</div>
+</div>
+
+<footer>
+  Prepared by <span>Kairo Growth Agency</span> for Upstream Investment Partners &nbsp;·&nbsp; March 2026 &nbsp;·&nbsp; upstreamip.com
+</footer>
+
+<script>
+// ─── TOGGLE ───────────────────────────────────────────────
+function toggle(id) {
+  const el = document.getElementById(id);
+  el.classList.toggle('open');
+}
+
+// ─── COPY ─────────────────────────────────────────────────
+function copyText(id, btn) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.innerHTML;
+    btn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Copied!`;
+    btn.classList.add('copied');
+    setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('copied'); }, 2000);
+  });
+}
+
+function copyRaw(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.innerHTML;
+    btn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Copied!`;
+    btn.classList.add('copied');
+    setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('copied'); }, 2000);
+  });
+}
+
+// ─── LINKEDIN POSTS (built via JS) ────────────────────────
+const posts = [
+  {
+    tag: "Post 1", title: "Origin Story",
+    body: `I left Merrill Lynch 15 years ago.
+
+Not because I wasn't doing well. I was.
+
+I left because I sat across from a client — a retired teacher, 67 years old — and recommended a product I knew wasn't the best option for her.
+
+It was the best option the firm offered.
+
+I drove home that night and decided I was done making that distinction.
+
+Upstream Investment Partners started as a personal commitment: build an environment where every advisor can give genuinely independent advice. No proprietary products. No sales quotas. No conflict between what's good for the client and what's good for the firm.
+
+15 years later: 130+ advisors. 17 states. Billions in AUM under management.
+
+The teacher's name was Patricia. I think about her every time someone asks me why I built this.
+
+If you're an advisor who's had your own version of that moment — I'd like to connect.
+
+#IndependentAdvice #FinancialPlanning #FinancialAdvisors #Fiduciary #Upstream`
+  },
+  {
+    tag: "Post 2", title: "Industry Myth",
+    body: `The financial services industry has a carefully maintained lie:
+
+"Bigger firm = better advice."
+
+Here's what's actually true:
+
+Bigger firms have more products. More products means more product selection pressure on advisors. More pressure means more recommendations that are good for the firm and acceptable for the client — not optimal for the client.
+
+Independent advisors — working through open architecture platforms like LPL Financial — have access to the exact same investment universe as Goldman Sachs or Merrill Lynch.
+
+The difference: their compensation isn't tied to which product they put you in.
+
+That single variable changes the entire advisory relationship.
+
+The biggest firm isn't giving you the best advice. The right advisor is.
+
+How do you find the right advisor? Ask them if they're a fiduciary. Ask how they're compensated. Ask if any of their recommendations are proprietary to their firm.
+
+The answers will tell you everything.
+
+#WealthManagement #FinancialPlanning #Fiduciary #IndependentFinancialAdvice`
+  },
+  {
+    tag: "Post 3", title: "Advisor Transition Story",
+    body: `An advisor called me last spring. He'd been at Edward Jones for 14 years.
+
+His book was $65 million. His payout was 38%. He'd spent a decade building client relationships that — technically — belonged to the firm.
+
+He asked me one question: "How many advisors who make this move regret it?"
+
+I told him the truth: in 15 years and 130+ advisor transitions, I've had two people go back to captive environments. One had a family situation that required the simplicity of a salaried role. The other found the administrative side of independence harder than expected.
+
+Neither regretted the attempt.
+
+He made the move in August. At 12 months, his client retention was 87%. His payout was 91%. His income in year one was higher than his best year at Edward Jones.
+
+He sent me a text last month: "I should have done this seven years ago."
+
+If you're in the same place he was — I'll answer the same question honestly.
+
+#FinancialAdvisors #RIA #IndependentAdvisor #AdvisorRecruiting #LPLFinancial`
+  },
+  {
+    tag: "Post 4", title: "Social Security Value Post",
+    body: `One question that can save you $50,000–$200,000 in retirement:
+
+"When should I claim Social Security?"
+
+Most people claim at 62 because that's when they can. Or at 66 because that's "full retirement age." Or at 70 because someone told them that's the smart move.
+
+The right answer depends on: your health history, your spouse's benefit, your other income sources in early retirement, your tax situation, and the specific break-even calculations for your circumstances.
+
+There is no universal right answer. But there are commonly wrong answers — and most people are making them.
+
+The advisors in our network do a full Social Security optimization analysis as part of every comprehensive financial plan. It takes about an hour. It regularly surfaces $50K–$200K in additional lifetime benefits.
+
+This is what independent advice looks like: someone who has the time, the tools, and the incentive to get this right for you.
+
+If you want to run the numbers on your situation, drop a comment or message me.
+
+#RetirementPlanning #SocialSecurity #FinancialPlanning #WealthManagement`
+  },
+  {
+    tag: "Post 5", title: "Controversial Take",
+    body: `Hot take: your financial advisor should not be at a bank.
+
+Bank-based advisors are, almost without exception, operating under a model where the primary product is the bank's products. The checking accounts, the bank's proprietary funds, the insurance products the bank is distributing that quarter.
+
+This isn't a criticism of the individual advisors — most of them are trying to do right by their clients within the constraints they have.
+
+It's a criticism of the model. And the model has a structural conflict.
+
+The solution isn't a different bank. It's a different model.
+
+Independent fiduciary advisors are paid to give you advice. Not to sell you products. Not to hit a product quota before quarter-end.
+
+The independent model has existed for decades. The wirehouses have spent decades marketing against it. That's not a coincidence.
+
+Do with that what you will.
+
+(Yes, this will annoy some people. That's fine.)
+
+#FinancialAdvice #Fiduciary #WealthManagement #IndependentAdvice`
+  },
+  {
+    tag: "Post 6", title: "Philosophy / Brand",
+    body: `"Independent... but not alone."
+
+When I was building Upstream, I kept coming back to this tension: the best reason to go independent is the autonomy. The hardest thing about going independent is the isolation.
+
+Captive firms solve the isolation problem with a culture that comes at a price: your independence, your open architecture, and your ability to put the client's interests first without friction.
+
+I wanted to build something that solved the isolation without imposing the cost.
+
+130 advisors across 17 states who all chose to be here. A network built on a shared belief — that financial advice should be genuinely conflict-free — rather than a shared employer.
+
+Peer networks. Specialist access. Shared resources. LPL Financial's institutional infrastructure.
+
+The culture of a firm you'd actually want to work for. The economics of true independence.
+
+That's what 15 years of building this looks like.
+
+If you're an advisor who's been looking for exactly this — send me a message.
+If you're a client who's been looking for exactly this — same.
+
+#IndependentAdvisor #UpstreamIP #FinancialPlanning #FinancialFreedom`
+  },
+];
+
+const postContainer = document.getElementById('s05-posts');
+posts.forEach((post, i) => {
+  const id = `post-acc-${i}`;
+  const textId = `post-text-${i}`;
+  postContainer.innerHTML += `
+  <div class="accordion" id="${id}">
+    <button class="accordion-trigger" onclick="toggle('${id}')">
+      <div class="accordion-label">
+        <span class="acc-tag">${post.tag}</span>
+        <span class="acc-title">${post.title}</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="copy-block">
+        <div class="copy-text" id="${textId}">${post.body}</div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyText('${textId}', this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Post
+        </button>
+        <span class="copy-hint">Includes hashtags</span>
+      </div>
+    </div>
+  </div>`;
+});
+
+// ─── LINKEDIN ADS ─────────────────────────────────────────
+const ads = [
+  {
+    tag: "Variant A", title: "Direct Challenge",
+    headline: "Your clients trust you. Your firm trusts its product shelf.",
+    body: `When those two things conflict — and they do, more than you're supposed to notice — who wins?
+
+Independent advisors through Upstream Investment Partners work with the same investment universe as the wirehouses. Without the product quotas. Without the proprietary shelf. Without the conflict.
+
+130+ advisors across 17 states have made the move. Most say they should have done it sooner.
+
+Download our free Independence Checklist: 12 questions to ask before making your move.`,
+    cta: "Get the Checklist"
+  },
+  {
+    tag: "Variant B", title: "The Math",
+    headline: "Wirehouse payout: 38%. Independent payout: 91%. Same clients. Different model.",
+    body: `If you're producing $500K at a wirehouse, you're keeping $175–225K.
+
+In an independent model through LPL Financial, you're keeping $425–475K.
+
+Yes, there are costs. No, the math doesn't usually flip in the wirehouse's favor.
+
+Upstream Investment Partners — 130+ advisors, 17 states, 15 years — helps experienced advisors make the transition without losing clients, compliance standing, or income momentum.
+
+Download the Independence Checklist and start the conversation.`,
+    cta: "See the Numbers"
+  },
+  {
+    tag: "Variant C", title: "Story Entry",
+    headline: "He had $65M in AUM and a 38% payout. One year later: same clients, 91% payout.",
+    body: `He'd been at a wirehouse for 14 years. Producing well. Also watching the majority of his revenue go to a firm that limited his product shelf and owned his client relationships.
+
+He joined Upstream. Retained 87% of his AUM in the first year. More than doubled his take-home income.
+
+He's one of 130+ advisors who've made this transition with us.
+
+If you've been thinking about independence — the first step is knowing what you don't know. Download our free Independence Checklist.`,
+    cta: "Download the Checklist"
+  }
+];
+
+const adContainer = document.getElementById('s06-ads');
+ads.forEach((ad, i) => {
+  const id = `ad-acc-${i}`;
+  const fullText = `HEADLINE:\n${ad.headline}\n\nBODY:\n${ad.body}\n\nCTA: ${ad.cta}`;
+  adContainer.innerHTML += `
+  <div class="accordion" id="${id}">
+    <button class="accordion-trigger" onclick="toggle('${id}')">
+      <div class="accordion-label">
+        <span class="acc-tag">${ad.tag}</span>
+        <span class="acc-title">${ad.title}</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="copy-block" style="padding:0;">
+        <div class="ad-table">
+          <div class="ad-row"><div class="ad-key">Headline</div><div class="ad-val headline">${ad.headline}</div></div>
+          <div class="ad-row"><div class="ad-key">Body</div><div class="ad-val">${ad.body.replace(/\n\n/g,'<br><br>').replace(/\n/g,'<br>')}</div></div>
+          <div class="ad-row"><div class="ad-key">CTA</div><div class="ad-val" style="font-weight:600;">${ad.cta}</div></div>
+        </div>
+      </div>
+      <div class="copy-actions">
+        <button class="btn-copy" onclick="copyRaw(${JSON.stringify(fullText)}, this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Full Ad
+        </button>
+        <span class="copy-hint">Copies headline + body + CTA</span>
+      </div>
+    </div>
+  </div>`;
+});
+
+// ─── HEADLINES & LEAD MAGNETS ─────────────────────────────
+const s07Data = [
+  {
+    acc: "s07-a", tag: "End Clients", title: "Landing Page Headlines",
+    items: [
+      { label: "Headline 1 — Recommended", text: "Your Financial Advisor Works for a Firm. Ours Work for You." },
+      { label: "Headline 2", text: "What If the Best Financial Advice Didn't Come with a Conflict of Interest Attached?" },
+      { label: "Headline 3", text: "7 Questions Most People Never Think to Ask Their Financial Advisor — And Why the Answers Change Everything" },
+      { label: "Subheadline — Use with any headline above", text: "Upstream Investment Partners is an independent, conflict-free advisory network. 130+ advisors. 17 states. Zero proprietary products. Built so you can get financial advice that's actually independent — backed by LPL Financial's institutional infrastructure." },
+    ]
+  },
+  {
+    acc: "s07-b", tag: "Advisor Recruits", title: "Landing Page Headlines",
+    items: [
+      { label: "Headline 1 — Recommended", text: "You Got Into Financial Planning to Help People. Not to Hit a Product Quota." },
+      { label: "Headline 2", text: "Same Clients. Same Production. 91% Payout Instead of 38%." },
+      { label: "Headline 3", text: "Independent Advisors Don't Work for a Firm. They Work for Their Clients. There's a Difference." },
+      { label: "Subheadline — Use with any headline above", text: "Upstream Investment Partners gives experienced financial advisors the resources of a large firm, the economics of true independence, and a network of 130+ colleagues who chose to be here. Independent — but not alone." },
+    ]
+  },
+  {
+    acc: "s07-c", tag: "End Clients", title: "Lead Magnet Titles",
+    items: [
+      { label: "Primary — PDF Guide", text: "\"The Independent Advisor Advantage: 7 Questions to Ask Before Trusting Anyone with Your Retirement\"" },
+      { label: "High-Conversion Alternative — Quiz", text: "\"Is Your Financial Advisor Actually Working for You? Take the 3-Minute Independence Audit\"" },
+    ]
+  },
+  {
+    acc: "s07-d", tag: "Advisor Recruits", title: "Lead Magnet Titles",
+    items: [
+      { label: "Primary — PDF Checklist", text: "\"The Independence Checklist: 12 Questions to Ask Before Making Your Move\"" },
+      { label: "Alternative — PDF Guide", text: "\"The Wirehouse Exit Guide: What 130 Advisors Wish They'd Known Before Going Independent\"" },
+    ]
+  }
+];
+
+const s07Container = document.getElementById('s07-content');
+s07Data.forEach(group => {
+  let itemsHtml = group.items.map((item, j) => `
+    <div class="headline-card">
+      <div class="hl-label">${item.label}</div>
+      <div class="hl-text">${item.text}</div>
+      <div class="hl-actions">
+        <button class="btn-copy" onclick="copyRaw(${JSON.stringify(item.text)}, this)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy
+        </button>
+      </div>
+    </div>`).join('');
+
+  s07Container.innerHTML += `
+  <div class="accordion" id="${group.acc}">
+    <button class="accordion-trigger" onclick="toggle('${group.acc}')">
+      <div class="accordion-label">
+        <span class="acc-tag">${group.tag}</span>
+        <span class="acc-title">${group.title}</span>
+      </div>
+      <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-body">
+      <div class="copy-block" style="background:white;">
+        <div class="headline-cards">${itemsHtml}</div>
+      </div>
+    </div>
+  </div>`;
+});
+
+// ─── NAV ACTIVE STATE ──────────────────────────────────────
+const sections = ['s03','s04','s05','s06','s07'];
+const navTabs = document.querySelectorAll('.nav-tab');
+window.addEventListener('scroll', () => {
+  let current = 's03';
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 120) current = id;
+  });
+  navTabs.forEach(tab => {
+    tab.classList.toggle('active', tab.getAttribute('href') === `#${current}`);
+  });
+});
+</script>
+</body>
+</html>
